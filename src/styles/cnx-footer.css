@@ -28,6 +28,8 @@
 .cnx-footer-logo { display: inline-block; }
 .cnx-footer-logo img { display: block; width: auto; height: 34px; }
 .cnx-footer-tagline { margin: 18px 0 0; max-width: 270px; font-size: 16px; line-height: 1.9; }
+.cnx-footer-address { margin: 18px 0 0; max-width: 300px; font-size: 16px; font-style: normal; line-height: 1.75; }
+.cnx-footer-address strong { font-weight: 500; color: #fff; letter-spacing: .02em; }
 
 .cnx-footer-head { margin: 4px 0 22px; font: 500 18px/1.2 var(--font-body); color: #fff; letter-spacing: 0; }
 .cnx-footer-col ul { margin: 0; padding: 0; list-style: none; }
