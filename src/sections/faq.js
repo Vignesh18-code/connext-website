@@ -1,7 +1,7 @@
 // FAQ — one answer open at a time. The panel's height eases open while its
 // text fades and lifts in; closing reverses it. Uses `hidden` + aria-expanded
 // so screen readers and no-JS visitors get the right state.
-import { gsap, ScrollTrigger, revealGroup, TextReveal, FadeUp, LineReveal } from '../reveal.js';
+import { gsap, ScrollTrigger, revealGroup, TextReveal, FadeUp } from '../reveal.js';
 
 export function initFaq() {
   const root = document.querySelector('.home-faq-wrap');
@@ -19,8 +19,6 @@ export function initFaq() {
     tweens: () => [
       new FadeUp({ el: q('.home-faq-eyebrow') }),
       new TextReveal({ el: q('.home-faq-title .heading') }),
-      new TextReveal({ el: q('.home-faq-desc .txt'), delay: 0.2 }),
-      new LineReveal({ el: q('.home-faq-main .line'), delay: 0.2 }),
     ],
   });
 
