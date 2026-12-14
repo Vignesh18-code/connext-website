@@ -581,3 +581,8 @@ body { color: var(--content-main); }
   .hero-anim { filter: none; }
   .home-hero.is-revealed .hero-line-in.is-accent { animation: none; }
 }
+
+/* Links outside the top nav were switched off (no href): they keep their
+   look but read as plain text, with no pointer or hover change. */
+a:not([href]) { cursor: default; }
+.cnx-footer a:not([href]):hover { color: inherit; }

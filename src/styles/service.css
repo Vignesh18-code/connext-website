@@ -395,7 +395,7 @@
   align-items: center;
   width: 100vw;
 }
-.home-service-btn { cursor: pointer; text-decoration: none; color: inherit; }
+.home-service-btn { cursor: default; text-decoration: none; color: inherit; }
 
 /* road strips above and below the black panel */
 .home-service-main-road { position: absolute; left: 0; width: 300vw; height: var(--road-height); }
