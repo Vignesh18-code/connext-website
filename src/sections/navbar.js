@@ -27,6 +27,21 @@ export function initNavbar() {
   nav.querySelectorAll('.site-nav-panel a, .site-nav-panel button, .site-nav-logo')
     .forEach((el) => el.addEventListener('click', close));
 
+  // In-page links: "#" goes back to the top of the home screen, "#footer"
+  // (Careers, Contact Us) to the footer. Glide there through Lenis so the
+  // scroll-driven sections stay in step; without Lenis the browser jumps.
+  nav.querySelectorAll('a[href^="#"]').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      const hash = link.getAttribute('href');
+      const target = hash === '#' ? 0 : document.querySelector(hash);
+      if (target === null) return;
+      event.preventDefault();
+      if (window.lenis) window.lenis.scrollTo(target, { duration: 1.6 });
+      else if (target === 0) window.scrollTo({ top: 0 });
+      else target.scrollIntoView();
+    });
+  });
+
   document.addEventListener('click', (event) => {
     if (nav.classList.contains('is-open') && !event.target.closest('.site-nav')) close();
   });
