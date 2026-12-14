@@ -106,10 +106,10 @@
 .home-faq-wrap .home-faq-main-item-ans-in { padding: 6px 20px 26px; }
 .home-faq-wrap .home-faq-main-item-ans p {
   margin: 0;
-  max-width: 88ch;
   color: #a3a3a3;
   font: 400 16px/1.65 var(--font-body);
 }
+.home-faq-wrap .home-faq-main-item-ans p + p { margin-top: .6em; }
 
 /* --- states ---------------------------------------------------------------- */
 .home-faq-wrap .home-faq-main-item.is-open .home-faq-main-item-icon svg { transform: rotate(180deg); }
