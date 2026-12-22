@@ -9,6 +9,7 @@ import { AIRPORTS, FLIGHTS, SEA_LABELS, OPTS } from './data.js';
 import { initSmoothScroll } from './smooth.js';
 import { ScrollTrigger } from './reveal.js';
 import { initNavbar } from './sections/navbar.js';
+import { initDownload } from './sections/download.js';
 import { initLinkRandom } from './link-random.js';
 import { initPickup } from './sections/pickup.js';
 import { initCity } from './sections/city.js';
@@ -143,6 +144,7 @@ requestAnimationFrame(() => {
 initSmoothScroll();
 
 initNavbar();
+initDownload();
 initLinkRandom();
 initPickup();
 initCity();
